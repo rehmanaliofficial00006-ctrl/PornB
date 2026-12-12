@@ -1,0 +1,10 @@
+{
+  "name": "abdul-md-apihub",
+  "version": "1.0.0",
+  "private": true,
+  "dependencies": {
+    "@distube/ytdl-core": "^4.16.4",
+    "@expo-google-fonts/noto-naskh-arabic": "^0.4.5",
+    "dejavu-fonts-ttf": "^2.37.3"
+  }
+}
